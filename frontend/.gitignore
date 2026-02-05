@@ -1,0 +1,27 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+venv/
+.venv/
+env/
+
+# ML artifacts
+data/
+datasets/
+models/
+checkpoints/
+*.h5
+*.pt
+*.pth
+*.ckpt
+*.npz
+
+# Frontend
+node_modules/
+build/
+dist/
+
+# OS
+.DS_Store
+Thumbs.db
